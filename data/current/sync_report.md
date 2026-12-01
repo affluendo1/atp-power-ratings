@@ -1,11 +1,11 @@
 # ATP Power Ratings sync report
 
-Checked (UTC): 2026-11-30T02:00:23.204089+00:00
+Checked (UTC): 2026-12-01T09:26:18.506017+00:00
 Coverage: 2023-12-31 to 2026-11-29
-Results indexed: 32,659
+Results indexed: 32,731
 Players: 1,564
-Events: 1,131
-New matches: 214
+Events: 1,133
+New matches: 72
 Corrected matches: 0
 Manual men's-special-event matches: 25
 
@@ -13,7 +13,7 @@ Manual men's-special-event matches: 25
 - ATP Finals: 60
 - ATP Tour: 6,458
 - ATP Tour Qualifying: 2,570
-- Challenger: 19,888
+- Challenger: 19,960
 - Davis Cup: 706
 - Grand Slam: 2,868
 - Hopman Cup: 7
