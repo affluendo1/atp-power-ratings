@@ -1,11 +1,11 @@
 # ATP Power Ratings sync report
 
-Checked (UTC): 2026-12-14T09:00:32.324098+00:00
+Checked (UTC): 2026-12-15T14:59:50.154544+00:00
 Coverage: 2023-12-31 to 2026-12-13
 Results indexed: 33,118
 Players: 1,597
 Events: 1,146
-New matches: 187
+New matches: 0
 Corrected matches: 0
 Manual men's-special-event matches: 25
 
