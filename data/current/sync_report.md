@@ -1,6 +1,6 @@
 # ATP Power Ratings sync report
 
-Checked (UTC): 2026-12-18T23:45:26.903175+00:00
+Checked (UTC): 2026-12-19T23:11:14.234573+00:00
 Coverage: 2023-12-31 to 2026-12-13
 Results indexed: 33,118
 Players: 1,597
