@@ -1,12 +1,12 @@
 {
-  "checked_at_utc": "2026-12-25T00:21:54.272155+00:00",
+  "checked_at_utc": "2026-12-26T00:13:30.571137+00:00",
   "new_results": true,
-  "new_matches": 18504,
+  "new_matches": 5429,
   "corrected_matches": 0,
   "matches": 33242,
   "players": 1605,
   "events": 1150,
-  "coverage_start": "2023-12-31",
+  "coverage_start": "2023-12-29",
   "coverage_end": "2026-12-20",
   "event_counts": {
     "ATP Finals": 75,
