@@ -1,23 +1,23 @@
 {
-  "checked_at_utc": "2026-12-29T03:03:12.962368+00:00",
+  "checked_at_utc": "2026-12-30T01:23:07.141597+00:00",
   "new_results": true,
-  "new_matches": 80,
+  "new_matches": 728,
   "corrected_matches": 0,
-  "matches": 33244,
-  "players": 1602,
-  "events": 1150,
-  "coverage_start": "2023-12-29",
+  "matches": 33969,
+  "players": 1610,
+  "events": 1173,
+  "coverage_start": "2023-12-30",
   "coverage_end": "2026-12-20",
   "event_counts": {
     "ATP Finals": 75,
     "ATP Tour": 6458,
     "ATP Tour Qualifying": 2570,
-    "Challenger": 20456,
+    "Challenger": 21183,
     "Davis Cup": 706,
     "Grand Slam": 2868,
     "Hopman Cup": 7,
     "Laver Cup": 29,
-    "United Cup": 75
+    "United Cup": 73
   },
   "source_files": [
     "2023_challenger.csv",
