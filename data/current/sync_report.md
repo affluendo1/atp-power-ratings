@@ -1,11 +1,11 @@
 # ATP Power Ratings sync report
 
-Checked (UTC): 2026-12-30T01:23:07.141597+00:00
-Coverage: 2023-12-30 to 2026-12-20
-Results indexed: 33,969
+Checked (UTC): 2026-12-31T01:08:11.161574+00:00
+Coverage: 2023-12-31 to 2026-12-20
+Results indexed: 33,965
 Players: 1,610
 Events: 1,173
-New matches: 728
+New matches: 5
 Corrected matches: 0
 Manual men's-special-event matches: 25
 
@@ -18,7 +18,7 @@ Manual men's-special-event matches: 25
 - Grand Slam: 2,868
 - Hopman Cup: 7
 - Laver Cup: 29
-- United Cup: 73
+- United Cup: 69
 
 ## Source files
 - 2023_challenger.csv
